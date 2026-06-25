@@ -35,6 +35,10 @@ A full-stack CRM (Customer Relationship Management) system built specifically fo
 ### Invoice Sending
 - Generate and email a professional HTML invoice for any completed job directly from the customer's job history
 
+### Note
+- For proof this is a real company please refer to google and search up "Calgary 5 Star Cleaning"
+
+
 ---
 
 ## Tech Stack
