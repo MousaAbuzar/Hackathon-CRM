@@ -1,6 +1,6 @@
 # Calgary 5 Star Cleaning — CRM
 
-A full-stack CRM (Customer Relationship Management) system built specifically for Calgary 5 Star Cleaning. Manage customers, schedule jobs, track bookings, run email campaigns, and monitor business performance — all in one place.
+A full-stack CRM (Customer Relationship Management) system built specifically for Calgary 5 Star Cleaning (my own company). Manage customers, schedule jobs, track bookings, run email campaigns, and monitor business performance — all in one place.
 
 ![Dashboard Preview](docs/preview.png)
 
